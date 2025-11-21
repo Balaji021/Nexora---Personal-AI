@@ -1,0 +1,7 @@
+{
+  "name": "Nexora",
+  "description": "Next-generation AI workspace featuring context-aware chat, calendar integration, and developer tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
